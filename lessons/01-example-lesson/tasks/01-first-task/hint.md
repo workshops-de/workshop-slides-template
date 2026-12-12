@@ -1,7 +1,4 @@
-## Hints
-
-<details>
-<summary>💡 Hint 1: Node Version</summary>
+- **Node version**
 
 Make sure you're using the correct Node.js version. You can use `nvm` to switch versions:
 
@@ -9,14 +6,11 @@ Make sure you're using the correct Node.js version. You can use `nvm` to switch 
 nvm use
 ```
 
-</details>
+---
 
-<details>
-<summary>💡 Hint 2: Port Already in Use</summary>
+- **Port already in use**
 
 If port 3000 is already in use, you can either:
 
 - Stop the other process using that port
 - Change the port in your environment variables
-
-</details>

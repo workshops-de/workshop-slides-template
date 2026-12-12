@@ -1,7 +1,4 @@
-## Hints
-
-<details>
-<summary>💡 Hint 1: Basic Implementation</summary>
+- **Basic implementation**
 
 ```typescript
 process(input: string): string {
@@ -9,10 +6,9 @@ process(input: string): string {
 }
 ```
 
-</details>
+---
 
-<details>
-<summary>💡 Hint 2: Error Handling</summary>
+- **Error handling**
 
 ```typescript
 if (!input) {
@@ -20,10 +16,9 @@ if (!input) {
 }
 ```
 
-</details>
+---
 
-<details>
-<summary>💡 Hint 3: Complete Solution</summary>
+- **Complete solution**
 
 ```typescript
 export class ExampleService {
@@ -35,5 +30,3 @@ export class ExampleService {
   }
 }
 ```
-
-</details>

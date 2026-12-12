@@ -142,7 +142,7 @@ git_tag_completed: solution--task-name
 
 **body.md** - Main task description with full Markdown support.
 
-**hint.md** - Collapsible hints using `<details>` tags.
+**hint.md** - One hint per step from `body.md`, separated by `---`.
 
 **bonus.md** - Additional challenges for fast learners.
 
