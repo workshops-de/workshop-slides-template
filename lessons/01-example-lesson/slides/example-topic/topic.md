@@ -1,6 +1,6 @@
 ---
 layout: cover
-logo: lessons/01-example-lesson/slides/example-topic/Icon.png
+logo: example-topic/Icon.png
 ---
 
 # Your Workshop
