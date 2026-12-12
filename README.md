@@ -34,6 +34,7 @@ Open http://localhost:3030 to see your slides.
 ├── lessons/
 │   └── 01-example-lesson/           # Lesson folder
 │       ├── lesson.yml               # Lesson metadata (synced to platform)
+│       ├── logo.png                 # Optional PNG. A missing file keeps the current logo
 │       ├── 01-example-lesson.md     # Main slide deck entry point
 │       ├── slides/                  # Slide content organized by topic
 │       │   └── example-topic/
@@ -81,15 +82,21 @@ mkdir -p lessons/02-new-lesson/tasks/01-first-task
 ```yaml
 name: New Lesson Title
 position: 2
+# Email of the person shown on the lesson. Must match a trainer account.
+# An unknown or missing email stores no trainer.
 trainer: trainer@workshops.de
 github_code_url: https://github.com/org/code-repo
 git_tag_starting: main
 slides_type: slidev
+# false skips importing and generating a PDF and is stored as false.
+# A missing key stores true.
 pdf_generation_enabled: true
 stackblitz_enabled: true
 codesandbox_enabled: false
 deprecated: false
 ```
+
+Put an optional `logo.png` next to `lesson.yml`. The sync accepts PNG only. A missing file keeps the current classroom logo. There is no logo key in `lesson.yml`.
 
 ### 3. Create Main Slide File
 
@@ -128,8 +135,10 @@ category: 'Basics'
 preparation: false
 estimated_time_in_minutes: 15
 always_unlocked: false
-git_tag_completed: solution-01-task-name
+git_tag_completed: solution--task-name
 ```
+
+`git_tag_completed` uses `solution--{task-slug}`: a double dash and no position number, so renumbering a task keeps its tag. The classroom compares the previous tag, or `git_tag_starting` for the first task, to this tag after the solution is unlocked. There is no solution markdown field. Omit the tag when the exercise has no code solution.
 
 **body.md** - Main task description with full Markdown support.
 

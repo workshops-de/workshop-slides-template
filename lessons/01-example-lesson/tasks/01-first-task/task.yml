@@ -7,7 +7,7 @@ estimated_time_in_minutes: 10
 always_unlocked: true
 
 # Git Integration
-git_tag_completed: solution-01-first-task
+git_tag_completed: solution--first-task
 
 # Note: Markdown content is loaded from separate files:
 # - body.md           -> Main task description
